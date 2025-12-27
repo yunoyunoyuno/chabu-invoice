@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+foodland/
+*.ipynb
+.ipynb_checkpoints/
+extraction_result.json
+bold_text_detection_result.json
+visualization_result.png
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+README.md
+QUICK_START.md
+README_API.md
+README_SUBTABLE_API.md
+PROJECT_SUMMARY.txt
+TABLE_EXTRACTION_PROCESS.txt
+
+# Streamlit
+streamlit_binarization_viewer.py
